@@ -1,0 +1,98 @@
+{
+    "name": "AppZ Settings",
+    "module": "AppZ Calculator",
+    "doctype": "DocType",
+    "document_type": "Setup",
+    "issingle": 1,
+    "engine": "InnoDB",
+    "field_order": [
+        "section_discounts",
+        "btc_discount_pct",
+        "inr_discount_pct",
+        "column_break_1",
+        "yearly_free_months",
+        "section_checkout",
+        "checkout_url",
+        "section_included",
+        "included_features",
+        "section_branding",
+        "company_name",
+        "support_email"
+    ],
+    "fields": [
+        {
+            "fieldname": "section_discounts",
+            "fieldtype": "Section Break",
+            "label": "Discounts"
+        },
+        {
+            "fieldname": "btc_discount_pct",
+            "fieldtype": "Percent",
+            "label": "Bitcoin Discount %",
+            "default": 40
+        },
+        {
+            "fieldname": "inr_discount_pct",
+            "fieldtype": "Percent",
+            "label": "INR Discount % (PPP)",
+            "default": 30
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "yearly_free_months",
+            "fieldtype": "Int",
+            "label": "Yearly Free Months",
+            "default": 2,
+            "description": "Months free when paying yearly"
+        },
+        {
+            "fieldname": "section_checkout",
+            "fieldtype": "Section Break",
+            "label": "Checkout"
+        },
+        {
+            "fieldname": "checkout_url",
+            "fieldtype": "Data",
+            "label": "Checkout URL",
+            "default": "https://simbotix.com/checkout"
+        },
+        {
+            "fieldname": "section_included",
+            "fieldtype": "Section Break",
+            "label": "What's Included (Display)"
+        },
+        {
+            "fieldname": "included_features",
+            "fieldtype": "Small Text",
+            "label": "Included Features",
+            "default": "Server setup & provisioning\nDaily backups (30-day retention)\nMonitoring & alerts\nSecurity updates & patches\nSSL certificates\nEmail support"
+        },
+        {
+            "fieldname": "section_branding",
+            "fieldtype": "Section Break",
+            "label": "Branding"
+        },
+        {
+            "fieldname": "company_name",
+            "fieldtype": "Data",
+            "label": "Company Name",
+            "default": "Simbotix"
+        },
+        {
+            "fieldname": "support_email",
+            "fieldtype": "Data",
+            "label": "Support Email",
+            "default": "hello@simbotix.com"
+        }
+    ],
+    "permissions": [
+        {
+            "role": "System Manager",
+            "read": 1,
+            "write": 1
+        }
+    ]
+}
